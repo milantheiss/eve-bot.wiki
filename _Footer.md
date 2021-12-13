@@ -1,1 +1,0 @@
-Bot created by Milan Theiß & Noah Alps
